@@ -7,4 +7,6 @@ jobs:
     - name: jai
       run: echo 'helloworld!'
     - name: moul
-      run: echo 'helloworld 2'
+      run: echo 'Lohita'
+    - name: jenni
+      run: echo '24cb027'
