@@ -1,0 +1,10 @@
+name: Hello World Pipeline
+on: push
+jobs:
+ Hello-World-job:
+   runs-on: ubuntu-runner
+   steps:
+    - name: jai
+      run: echo 'helloworld!'
+    - name: moul
+      run: echo 'helloworld 2'
