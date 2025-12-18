@@ -2,7 +2,7 @@ name: Hello World Pipeline
 on: push
 jobs:
  Hello-World-job:
-   runs-on: ubuntu-runner
+   runs-on: ubuntu-latest
    steps:
     - name: jai
       run: echo 'helloworld!'
